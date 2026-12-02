@@ -1,0 +1,34 @@
+# Python virtual environments
+venv/
+venv312/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Dataset files
+data/
+*.csv
+*.zip
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
